@@ -1,0 +1,240 @@
+/*HALAMAN REGISTER*/
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --pink: #f7a8c4;
+    --pink-light: #ffe3ed;
+    --pink-soft: #fff5f8;
+    --pink-dark: #e982aa;
+    --black: #171313;
+    --white: #ffffff;
+    --text: #393039;
+}
+
+/* BACKGROUND */
+body.register-page {
+    min-height: 100vh;
+    margin: 0;
+    padding: 35px 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Space Mono', monospace;
+    color: var(--text);
+
+    background-color: #fff8fa;
+    background-image:
+        linear-gradient(#f3dce5 1px, transparent 1px),
+        linear-gradient(90deg, #f3dce5 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+/* REGISTER BOX */
+.register-box {
+    width: 100%;
+    max-width: 480px;
+    margin: 20px auto;
+}
+
+/* MAIN CARD */
+.register-box .card {
+    border: 3px solid var(--black);
+    border-radius: 0;
+
+    background: var(--white);
+
+    box-shadow: 8px 8px 0 var(--black);
+    overflow: visible;
+}
+
+/* HEADER */
+.register-box .card-header {
+    padding: 22px 20px;
+
+    background: var(--pink);
+    border-bottom: 3px solid var(--black);
+    border-radius: 0;
+    text-align: center;
+}
+
+.register-box .card-header a {
+    color: var(--black);
+    text-decoration: none;
+}
+
+.register-box .card-header h1 {
+    margin: 0;
+    font-family: 'Press Start 2P', cursive;
+    font-size: 24px;
+    line-height: 1.6;
+    letter-spacing: 1px;
+}
+
+/* CARD BODY */
+.register-card-body {
+    padding: 28px 30px;
+    background: var(--white);
+}
+
+/* FORM INPUT GROUP */
+.register-card-body .input-group {
+    margin-bottom: 17px !important;
+    align-items: stretch;
+}
+
+/* FLOATING INPUT */
+.register-card-body .form-floating {
+    flex: 1;
+    min-width: 0;
+}
+
+.register-card-body .form-floating > .form-control {
+    height: 54px;
+    min-height: 54px;
+
+    border: 2px solid var(--black);
+    border-radius: 0;
+
+    background: var(--pink-soft);
+    color: var(--black);
+
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+
+    box-shadow: none;
+}
+
+/* INPUT FOCUS */
+.register-card-body .form-floating > .form-control:focus {
+    border-color: var(--pink-dark);
+    background: #fff;
+
+    box-shadow: 3px 3px 0 var(--pink);
+    z-index: 2;
+}
+
+/* FLOATING LABEL */
+.register-card-body .form-floating > label {
+    padding: 16px 13px;
+
+    color: #8e7882;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+}
+
+/* INPUT ICON */
+.register-card-body .input-group-text {
+    width: 48px;
+    justify-content: center;
+
+    border: 2px solid var(--black);
+    border-left: 0;
+    border-radius: 0;
+
+    background: var(--pink);
+    color: var(--black);
+    font-size: 17px;
+}
+
+/* REGISTER BUTTON */
+.register-card-body .btn-primary {
+    width: 100%;
+    min-height: 47px;
+
+    border: 2px solid var(--black);
+    border-radius: 0;
+
+    background: var(--pink);
+    color: var(--black);
+
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+
+    box-shadow: 4px 4px 0 var(--black);
+    transition: 0.15s ease;
+}
+
+.register-card-body .btn-primary:hover {
+    background: var(--pink-dark);
+    color: var(--black);
+
+    transform: translate(2px, 2px);
+    box-shadow: 2px 2px 0 var(--black);
+}
+
+/* BUTTON ROW */
+.register-card-body .row {
+    margin-top: 22px;
+    margin-bottom: 22px;
+
+    display: flex;
+    justify-content: flex-end;
+}
+
+.register-card-body .row .col-4 {
+    width: 100%;
+    flex: 0 0 100%;
+}
+
+/* LOGIN LINK */
+.register-card-body .mb-0 {
+    margin-top: 20px;
+    padding-top: 17px;
+
+    border-top: 2px dashed var(--pink);
+
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.register-card-body a {
+    color: #cf6490;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.register-card-body a:hover {
+    color: var(--black);
+    text-decoration: underline;
+}
+
+/* RESPONSIVE MOBILE */
+@media (max-width: 480px) {
+
+    body.register-page {
+        padding: 20px 22px;
+    }
+
+    .register-box {
+        max-width: 100%;
+    }
+
+    .register-box .card-header {
+        padding: 18px;
+    }
+
+    .register-box .card-header h1 {
+        font-size: 20px;
+    }
+
+    .register-card-body {
+        padding: 24px 18px;
+    }
+
+    .register-card-body .form-floating > .form-control {
+        font-size: 12px;
+    }
+
+    .register-card-body .form-floating > label {
+        font-size: 11px;
+    }
+
+    .register-card-body .mb-0 {
+        font-size: 11px;
+    }
+}

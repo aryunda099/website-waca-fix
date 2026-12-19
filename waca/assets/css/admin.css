@@ -1,0 +1,403 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --pink: #f7a8c4;
+    --pink-dark: #e982aa;
+    --pink-light: #ffe3ed;
+    --pink-soft: #fff5f8;
+    --black: #171313;
+    --white: #ffffff;
+    --text: #393039;
+    --muted: #887780;
+}
+
+
+body {
+    font-family: 'Space Mono', monospace !important;
+    color: var(--text);
+    background-color: #fff8fa !important;
+    background-image:
+        linear-gradient(#f3dce5 1px, transparent 1px),
+        linear-gradient(90deg, #f3dce5 1px, transparent 1px);
+    background-size: 30px 30px;
+}
+
+.app-wrapper {
+    background: transparent !important;
+}
+
+
+
+.app-header {
+    background: var(--white) !important;
+    border-bottom: 3px solid var(--black) !important;
+    box-shadow: 4px 4px 0 rgba(23,19,19,0.08);
+}
+
+.app-header .nav-link {
+    color: var(--black) !important;
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.app-header .nav-link:hover {
+    color: var(--pink-dark) !important;
+}
+
+.app-header .bi-list {
+    font-size: 24px;
+}
+
+
+.app-sidebar {
+    background: var(--pink-light) !important;
+    border-right: 3px solid var(--black);
+    box-shadow: none !important;
+}
+
+/* Logo */
+.sidebar-brand {
+    background: var(--pink) !important;
+    border-bottom: 3px solid var(--black);
+    padding: 18px 10px !important;
+}
+
+.sidebar-brand .brand-link {
+    color: var(--black) !important;
+    text-align: center;
+}
+
+.sidebar-brand .brand-text {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+/* Sidebar Menu */
+.sidebar-menu {
+    padding: 12px 10px !important;
+}
+
+.sidebar-menu .nav-header {
+    color: #9c5472 !important;
+    font-family: 'Space Mono', monospace;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 18px 10px 8px;
+}
+
+/* Menu Link */
+.sidebar-menu .nav-link {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 7px;
+    padding: 11px 12px !important;
+
+    color: var(--black) !important;
+    border: 2px solid transparent;
+    border-radius: 0 !important;
+
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+
+    transition: 0.15s ease;
+}
+
+/* Menu Icon */
+.sidebar-menu .nav-icon {
+    color: var(--black) !important;
+    font-size: 17px !important;
+    margin-right: 9px !important;
+}
+
+/* Hover */
+.sidebar-menu .nav-link:hover {
+    background: var(--pink) !important;
+    border: 2px solid var(--black);
+    color: var(--black) !important;
+    transform: translateX(2px);
+}
+
+/* Active Menu */
+.sidebar-menu .nav-link.active {
+    background: var(--white) !important;
+    border: 2px solid var(--black) !important;
+    color: var(--black) !important;
+    box-shadow: 3px 3px 0 var(--black);
+}
+
+/* =====================
+   MAIN CONTENT
+===================== */
+
+.app-main {
+    background: transparent !important;
+}
+
+/* Header Content */
+.app-content-header {
+    padding: 25px 0 15px;
+}
+
+.app-content-header h1 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 19px !important;
+    line-height: 1.8;
+    color: var(--black);
+    margin-bottom: 8px;
+}
+
+.app-content-header p {
+    font-size: 12px;
+    color: var(--muted) !important;
+    line-height: 1.8;
+}
+
+/* Content Spacing */
+.app-content {
+    padding-bottom: 30px;
+}
+
+
+.dashboard-section-title {
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    font-size: 15px;
+    color: var(--black);
+}
+
+
+.waca-stat-box {
+    background: #ffffff !important;
+    color: var(--black) !important;
+
+    border: 2px solid var(--black);
+    border-radius: 0 !important;
+
+    box-shadow: 5px 5px 0 var(--black) !important;
+
+    margin-bottom: 20px;
+    transition: 0.2s ease;
+}
+
+
+.waca-stat-box:nth-child(1) {
+    background: #f7a8c4 !important;
+}
+
+.waca-stat-box .inner {
+    padding: 18px;
+}
+
+.waca-stat-box .inner h3 {
+    font-family: 'Press Start 2P', cursive;
+    font-size: 22px;
+    color: var(--black);
+    margin-bottom: 12px;
+}
+
+.waca-stat-box .inner p {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--black);
+}
+
+/* Ikon */
+.waca-stat-box .small-box-icon {
+    color: rgba(23, 19, 19, 0.15) !important;
+    font-size: 55px !important;
+}
+
+/* Footer */
+.waca-stat-box .small-box-footer {
+    background: var(--pink-light) !important;
+    color: var(--black) !important;
+
+    border-top: 2px solid var(--black);
+
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 9px;
+}
+
+/* Hover */
+.waca-stat-box:hover {
+    transform: translate(2px, 2px);
+    box-shadow: 3px 3px 0 var(--black) !important;
+}
+
+.waca-stat-box .small-box-footer:hover {
+    background: var(--pink) !important;
+    color: var(--black) !important;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+
+    .waca-stat-box .inner {
+        padding: 14px;
+    }
+
+    .waca-stat-box .inner h3 {
+        font-size: 16px;
+    }
+
+    .waca-stat-box .inner p {
+        font-size: 10px;
+    }
+
+    .waca-stat-box .small-box-icon {
+        font-size: 40px !important;
+    }
+
+    .waca-stat-box .small-box-footer {
+        font-size: 9px;
+    }
+}
+
+.card {
+    background: var(--white) !important;
+
+    border: 3px solid var(--black) !important;
+    border-radius: 0 !important;
+
+    box-shadow: 6px 6px 0 var(--black) !important;
+    overflow: visible;
+}
+
+.card-header {
+    background: var(--pink) !important;
+    border-bottom: 2px solid var(--black) !important;
+    border-radius: 0 !important;
+}
+
+.card-header .card-title {
+    color: var(--black);
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+}
+
+.card-body {
+    padding: 22px !important;
+    color: var(--text);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.card-body h5 {
+    color: var(--black);
+    font-family: 'Space Mono', monospace;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+
+.btn {
+    border-radius: 0 !important;
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.15s ease;
+}
+
+.btn-primary {
+    background: var(--pink) !important;
+    border: 2px solid var(--black) !important;
+    color: var(--black) !important;
+    box-shadow: 3px 3px 0 var(--black);
+}
+
+.btn-primary:hover {
+    background: var(--pink-dark) !important;
+    color: var(--black) !important;
+    transform: translate(2px, 2px);
+    box-shadow: 1px 1px 0 var(--black);
+}
+
+
+.table {
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    color: var(--text);
+}
+
+.table thead th {
+    background: var(--pink-light) !important;
+    color: var(--black);
+    border-bottom: 2px solid var(--black) !important;
+    font-weight: 700;
+}
+
+.table td {
+    vertical-align: middle;
+    border-color: #f1dce4;
+}
+
+
+.form-control,
+.form-select {
+    border: 2px solid var(--black) !important;
+    border-radius: 0 !important;
+    background: var(--pink-soft);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+    box-shadow: none !important;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--pink-dark) !important;
+    background: white;
+}
+
+
+.app-footer {
+    background: var(--white) !important;
+    border-top: 3px solid var(--black) !important;
+
+    padding: 15px 20px;
+    color: var(--muted);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+}
+
+.app-footer strong {
+    color: var(--black);
+}
+
+
+@media (max-width: 768px) {
+
+    .app-content-header h1 {
+        font-size: 15px !important;
+    }
+
+    .app-content-header p {
+        font-size: 11px;
+    }
+
+    .card {
+        box-shadow: 4px 4px 0 var(--black) !important;
+    }
+
+    .card-body {
+        padding: 16px !important;
+    }
+
+    .sidebar-brand .brand-text {
+        font-size: 11px;
+    }
+
+    .app-footer {
+        font-size: 10px;
+    }
+}
+

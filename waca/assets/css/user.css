@@ -1,0 +1,47 @@
+
+/* SIDEBAR */
+.app-sidebar {
+    background-color: #FCE1ED !important;
+}
+
+/* LOGO SIDEBAR */
+.app-sidebar .sidebar-brand {
+    background-color: #F49AC2 !important;
+}
+
+/* TEKS LOGO */
+.app-sidebar .brand-link {
+    color: #FFFFFF !important;
+}
+
+/* MENU SIDEBAR */
+.app-sidebar .nav-link {
+    color: #743B59 !important;
+}
+
+/* MENU HOVER */
+.app-sidebar .nav-link:hover {
+    background-color: #F7B6D2 !important;
+    color: #642D4A !important;
+}
+
+/* MENU AKTIF */
+.app-sidebar .nav-link.active {
+    background-color: #FFFFFF !important;
+    color: #D94F91 !important;
+}
+
+/* JUDUL MENU */
+.app-sidebar .nav-header {
+    color: #A64F78 !important;
+}
+
+/* NAVBAR */
+.app-header {
+    background-color: #FFFFFF !important;
+}
+
+/* FOOTER */
+.app-footer {
+    background-color: #FFFFFF !important;
+}
